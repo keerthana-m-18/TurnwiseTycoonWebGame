@@ -1,4 +1,4 @@
-# 🎲 Turnwise Tycoon – Multiplayer Monopoly Strategy Web Game
+# 🎲 Turnwise Tycoon – Multiplayer Strategy Web Game
 
 ## 📖 Project Description
 
